@@ -12,7 +12,7 @@ https://github.com/marcolivierarsenault/moonraker-home-assistant/archive/refs/ta
 https://github.com/kamaradclimber/heishamon-homeassistant/archive/refs/tags/2.15.0.tar.gz|\
 https://github.com/mampfes/hacs_waste_collection_schedule/archive/refs/tags/v2.36.0.tar.gz"
 ARG FRONTEND_MODULES="\
-https://github.com/custom-cards/button-card/releases/download/v7.0.1/button-card.js|\
+https://github.com/custom-cards/button-card/releases/download/v7.1.0/button-card.js|\
 https://github.com/NemesisRE/kiosk-mode/releases/download/v16.0.0/kiosk-mode-es5.js|\
 https://github.com/piitaya/lovelace-mushroom/releases/download/v5.3.0/mushroom.js|\
 https://raw.githubusercontent.com/Hypfer/lovelace-valetudo-map-card/refs/heads/master/dist/valetudo-map-card.js"
